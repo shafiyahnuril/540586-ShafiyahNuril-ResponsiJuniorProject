@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="responsi/responsi.csproj" />
+  <Project Path="TrackerApp/TrackerApp.csproj" />
+</Solution>
